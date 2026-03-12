@@ -1,0 +1,17 @@
+# Claves
+local.properties
+.env
+
+# Archivos de IDE
+.idea/
+*.iml
+out/
+gen/
+
+# Archivos de Gradle y Build
+.gradle/
+build/
+
+# Otros
+*.bak
+*.swp

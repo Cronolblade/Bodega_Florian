@@ -1,0 +1,17 @@
+# Secretos (Lo más importante)
+local.properties
+.env
+
+# Archivos de IntelliJ IDEA
+.idea/
+*.iml
+out/
+gen/
+
+# Archivos de Gradle y Build
+.gradle/
+build/
+
+# Otros
+*.bak
+*.swp

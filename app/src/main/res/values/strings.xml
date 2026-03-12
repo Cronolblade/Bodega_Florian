@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">Bodega Florian</string>
+
+    <string name="sistema_punto_venta">Sistema de punto de Venta</string>
+    <string name="campo_correo">Correo Electrónico</string>
+    <string name="campo_password">Contraseña</string>
+    <string name="campo_usuario">Nombre de Usuario</string>
+    <string name="campo_nombres">Nombres</string>
+    <string name="campo_apellidos">Apellidos</string>
+
+    <string name="login_titulo">Iniciar Sesión</string>
+    <string name="login_boton">Ingresar al Sistema</string>
+    <string name="login_olvido_pass">¿Olvidaste tu contraseña?</string>
+    <string name="login_crear_cuenta">Crear cuenta nueva</string>
+    <string name="login_google">Continuar con Google</string>
+    <string name="login_error_correo">Ingresa un correo electrónico válido</string>
+
+    <string name="registro_titulo">Crear Cuenta</string>
+    <string name="registro_subtitulo">Únete a Bodega Florian</string>
+    <string name="registro_boton">Crear Cuenta</string>
+    <string name="registro_ya_tienes_cuenta">¿Ya tienes cuenta? Inicia Sesión</string>
+    <string name="registro_exito">Cuenta creada con éxito</string>
+    <string name="error_campos_obligatorios">Por favor complete los campos obligatorios</string>
+
+    <!-- Auth: Mensajes y Errores -->
+    <string name="auth_error_internet">Se requiere conexión a internet para esta acción.</string>
+    <string name="auth_error_login_offline_pass">Contraseña incorrecta (Modo offline).</string>
+    <string name="auth_error_usuario_no_local">Usuario no encontrado localmente. Conéctate a internet primero.</string>
+    <string name="auth_error_desconocido">Error desconocido.</string>
+    <string name="auth_login_exito">Inicio de sesión exitoso.</string>
+    <string name="auth_login_offline_exito">Inicio de sesión exitoso (Modo Offline).</string>
+    <string name="auth_registro_exito">Registro exitoso. Verifique su correo.</string>
+    <string name="auth_google_exito">Login con Google exitoso.</string>
+    <string name="auth_pass_actualizado">Contraseña actualizada.</string>
+    <string name="auth_recuperacion_envio">Se ha enviado un correo de recuperación. Revisa tu bandeja.</string>
+    
+    <!-- Auth: Validaciones ViewModel -->
+    <string name="auth_val_campos_vacios">Por favor complete todos los campos.</string>
+    <string name="auth_val_correo_invalido">Formato de correo inválido.</string>
+    <string name="auth_val_pass_corto">La contraseña debe tener al menos 6 caracteres.</string>
+
+</resources>
